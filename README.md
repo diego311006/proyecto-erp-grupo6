@@ -22,3 +22,6 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
+## Instalacion y ejecucion
+## 1. npm install
+## 2. npm run serve
