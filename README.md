@@ -26,3 +26,4 @@ See [Configuration Reference](https://cli.vuejs.org/config/).
 ## 1. npm install
 ## 2. npm run serve
 ## Descripcion: Sistema ERP para gestion empresarial
+- Frontend: Fabricio Matheus
