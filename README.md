@@ -29,3 +29,5 @@ See [Configuration Reference](https://cli.vuejs.org/config/).
 ## Instalacion y ejecucion
 1. npm install
 1. npm run server
+## Estado del ERP
+Base configurada correctamente para el laboratorio
